@@ -1,2 +1,13 @@
 # THE-COFFEE-HOUSE
-More than just coffee, it's a little escape from the everyday. A beautifully crafted cafe website celebrating good coffee, sweet moments, and the joy of slowing down. Built with HTML and CSS.
+## Project Description
+A modern cafe website showcasing menu, background, about cafe, order now, contact information .  
+Designed with a clean layout and a warm cafe inspired theme using HTML and CSS.
+## Technologies used 
+- HTML
+- CSS
+
+- ## Group members
+- Tayyaba Maryam (26f-3099)
+- Bakhtawan Rizwan (26f-3132)
+- Aqeel Ahmed (26f-3120)
+  
